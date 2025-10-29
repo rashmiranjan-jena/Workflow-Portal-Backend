@@ -1,0 +1,52 @@
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Build or cache directories
+dist/
+build/
+.cache/
+.tmp/
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+
+# Coverage or test output
+coverage/
+.nyc_output/
+
+# Docker files (optional)
+docker-compose.override.yml
+
+# Local database or data dump
+*.sqlite
+*.db
+dump.rdb
+
+# Mongoose debug output (if any)
+debug.log
+
+# Redis dump (optional)
+*.rdb
+
+# Misc
+*.bak
